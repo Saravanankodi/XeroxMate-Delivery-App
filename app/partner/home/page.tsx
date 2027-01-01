@@ -228,7 +228,7 @@ export default function PartnerHomePage() {
     // TODO: Call the accept-order API.
     console.log("Accept order:", orderId);
 
-    router.push("/partner/active/accepted");
+    setDashboardState("online-idle");
   }
 
   function handlePassOrder(orderId: string) {

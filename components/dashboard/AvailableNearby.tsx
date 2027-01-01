@@ -430,9 +430,7 @@ export default function AvailableNearby({
       } else {
         // Default navigation when no parent callback is supplied.
         router.push(
-          `/partner/active/delivery-navigation?orderId=${encodeURIComponent(
-            orderId
-          )}`
+          `/partner/home?orderId=${encodeURIComponent(orderId)}`
         );
       }
     } finally {

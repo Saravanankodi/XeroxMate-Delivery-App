@@ -4,7 +4,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   House,
-  Truck,
   Wallet,
   Headset,
   UserRound,
@@ -15,11 +14,6 @@ const navItems = [
     label: "Home",
     href: "/partner/home",
     icon: House,
-  },
-  {
-    label: "Active",
-    href: "/partner/active",
-    icon: Truck,
   },
   {
     label: "Earnings",
@@ -46,7 +40,7 @@ export default function Navbar() {
       aria-label="Rider navigation"
       className="fixed inset-x-0 bottom-0 z-50 border-t border-gray-200 bg-white pb-[env(safe-area-inset-bottom)]"
     >
-      <div className="mx-auto grid h-14 max-w-lg grid-cols-5">
+      <div className="mx-auto grid h-14 max-w-lg grid-cols-4">
         {navItems.map(({ label, href, icon: Icon }) => {
           const isActive =
             pathname === href || pathname.startsWith(`${ href }/`);
